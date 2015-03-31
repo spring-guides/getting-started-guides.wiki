@@ -39,6 +39,7 @@ If you wish to author an entirely new, 3rd party guide, you can do so.
 
 ### Tasks
 
+- [[Run sagan to test your own content]]
 - [[Create a Repository|Create a Repository]]
 - [[Working with AsciiDoctor|Working with AsciiDoctor]]
 - [[Configure a drone.io build plan|Configure a drone.io build plan]]
