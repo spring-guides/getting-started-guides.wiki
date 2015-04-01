@@ -26,6 +26,17 @@ URL:
 
 Add _committers_, _administrators_, and _viewers_ teams to the repository collaborators. 
 
+## Add Sagan service hook
+
+[Sagan](https://github.com/spring-io/sagan) caches rendered guide and evicts cached versions only when notified of changes on the repository.
+That's why it is required to configure a webhook in the guides repository settings:
+
+* Payload URL: `http://spring.io/webhook/docs/guides`
+* Content type: `application/json`
+* secret: ask @bclozel or @gregturn
+* events: `Just the push event`
+* state: `Active`
+
 ## Add HipChat service hook
 
 Configure the HipChat service hook with the following settings. This service hook will publish all repository activity to the Sagan Content HipChat room.
