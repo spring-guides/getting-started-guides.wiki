@@ -20,8 +20,6 @@ URL:
 
     http://spring.io/guides/gs/rest-service/
 
-> **Note:** do not use HTTPS URL
-
 ## Add collaborators
 
 Add _committers_, _administrators_, and _viewers_ teams to the repository collaborators. 
