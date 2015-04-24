@@ -43,4 +43,3 @@ If you wish to author an entirely new, 3rd party guide, you can do so.
 - [[Create a Repository|Create a Repository]]
 - [[Working with AsciiDoctor|Working with AsciiDoctor]]
 - [[Configure a drone.io build plan|Configure a drone.io build plan]]
-- Submit a pull request to [issue-aggregator](https://github.com/gregturn/issue-aggregator) so we can track new issues at http://issue-aggregator.guides.spring.io.
