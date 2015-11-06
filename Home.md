@@ -8,13 +8,13 @@ If you are interested in a new guide, then [open an issue with details](https://
 
 Getting Started Guides (GSGs) are:
 
-- **task-focused**, ideally on tasks that developers would naturally Google when they're faced with implementing something they've never done before.
+- **task-focused**&#8212;ideally focused on tasks that developers would naturally Google when they're faced with implementing something which they've never done before.
 
 - **NOT Spring project-specific**. GSGs always *incorporate* one or more Spring projects, but they are all about using Spring to *solve a real-world problem*.
 
 - the **hello world** of a given particular development task.
 
-- about **copying and pasting your way to working code**. Users of any skill level, background, etc should be able to walk through GSGs in a context-free fashion, needing no prerequisites other than a JDK and a build system.
+- about **copying and pasting your way to working code**. Users of any skill level, background, etc. should be able to walk through GSGs in a context-free fashion, needing no prerequisites other than a JDK and a build system.
 
 - designed to **capture users' attention and interest**, making them want to know more. GSGs connect to reference documentation, tutorials, and project pages, where users can drill into more detailed documentation.
 
@@ -22,13 +22,13 @@ Getting Started Guides (GSGs) are:
 
 - a **complement** to tutorials, reference apps, and project-specific sample apps.
 
-- keep it short, **short**, and **SHORT**. Don't write a book; write it as simple as possible.
+- to be kept short, **short**, and **SHORT**. Don't write a book; write it as simple as possible.
 
 ### Contributing to existing guides
 If you wish to submit pull requests to an existing guide, be sure to sign [Spring's Contributor License Agreement](https://support.springsource.com/spring_committer_signup).
 
-### Creating a new, 3rd party guide
-If you wish to author an entirely new, 3rd party guide, you can do so. 
+### Creating a new 3rd-party guide
+If you wish to author an entirely new 3rd-party guide, you can do so: 
 
 1. Use this repository as your basis for a new guide. Be sure to the follow the guidelines listed above as well as signing Spring's Contributor License Agreement.
 2. Create a fork of this repository and then start a new branch. Write the code and make your edits.
