@@ -35,8 +35,8 @@ That's why it is required to configure a webhook in the guides repository settin
 * events: `Just the push event`
 * state: `Active`
 
-## Add HipChat service hook
+## Add Slack service hook
 
-Configure the HipChat service hook with the following settings. This service hook will publish all repository activity to the Sagan Content HipChat room.
+Configure the Slack service hook by visiting Slack integration and finding GitHub hooks for sagan-content channel. This service hook will publish all repository activity to the Sagan Content Slack channel.
 
 Additionally, check the _Notify_ and _Active_ checkboxes to ensure activity is published correctly.
