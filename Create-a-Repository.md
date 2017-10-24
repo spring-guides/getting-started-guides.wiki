@@ -14,7 +14,7 @@ The description field in the repository is used on the spring.io web site to dis
 
 Description format:
 
-    <title> :: <description>
+    <title> :: <description> :: <comma-separated-list-of-projects>
 
 URL:
 
