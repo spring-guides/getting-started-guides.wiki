@@ -2,7 +2,7 @@ To write your own guide, it's handy to test out your changes locally.
 
 1. `git clone git@github.com:spring-io/sagan.git`
 1. `cd sagan`
-1. `GITHUB_GUIDES_OWNER_NAME=<your github id> GITHUB_GUIDES_OWNER_TYPE=users ./gradlew clean :sagan-site:run`
+1. `GITHUB_GUIDES_OWNER_NAME=<your github id> GITHUB_GUIDES_OWNER_TYPE=users ./gradlew clean :sagan-site:bootRun`
 1. Visit http://localhost:8080/guides
 
 This process will check out and run the sagan app on your local machine.
