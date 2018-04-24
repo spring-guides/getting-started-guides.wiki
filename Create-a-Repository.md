@@ -37,6 +37,4 @@ That's why it is required to configure a webhook in the guides repository settin
 
 ## Add Slack service hook
 
-Configure the Slack service hook by visiting Slack integration and finding GitHub hooks for sagan-content channel. This service hook will publish all repository activity to the Sagan Content Slack channel.
-
-Additionally, check the _Notify_ and _Active_ checkboxes to ensure activity is published correctly.
+In Slack, go to the #sagan-content channel, and type `/github subscribe spring-guides/gs-this-guides-name`. GitHub will then create the necessary link with the repository.
