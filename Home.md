@@ -1,4 +1,4 @@
-### Asking for a new guide
+### Asking for a new guide!
 
 If you are interested in a new guide, then [open an issue with details](https://github.com/spring-guides/getting-started-guides/issues).
 
