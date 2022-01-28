@@ -16,11 +16,11 @@ git pull git@github.com:<author's github id>/<author's repo name>.git <branch_wi
 
 For example, gs-producing-web-service was pulled in with:
 ```
-git pull git@github.com:maciejwalkowiak/draft-gs-producing-web-service.git master
+git pull git@github.com:maciejwalkowiak/draft-gs-producing-web-service.git main
 ```
-In this example, user **maciejwalkowiak** submitted from his **draft-gs-producing-web-service** repo on his **master** branch. If you're unsure, look the pull request's expandable instructions for manually merging to find a similar command.
+In this example, user **maciejwalkowiak** submitted from his **draft-gs-producing-web-service** repo on his **main** branch. If you're unsure, look the pull request's expandable instructions for manually merging to find a similar command.
 
-> **NOTE:** Don't worry about putting the commits on a separate branch for your local repo. Instead, just pull them into your master branch.
+> **NOTE:** Don't worry about putting the commits on a separate branch for your local repo. Instead, just pull them into your main branch.
 
 * When you're done, create a new repo at https://github.com/spring-guides based on existing procedures. Then push the author's guide along with any extra commits you added up to github.
 
