@@ -1,1 +1,1 @@
-perfect
+On the example shown here https://spring.io/guides/gs/consuming-rest/, the Restful API supposed to be consumed is no longer available or is taking too long to respond. When the example is executed, a org.springframework.web.client.ResourceAccessException caused by a java.net.ConnectException is thrown.
