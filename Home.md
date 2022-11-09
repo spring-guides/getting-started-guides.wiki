@@ -43,3 +43,7 @@ If you wish to author an entirely new 3rd-party guide, you can do so:
 - [[Create a Repository|Create a Repository]]
 - [[Working with AsciiDoctor|Working with AsciiDoctor]]
 - [[Configure a Travis CI build plan|https://github.com/spring-guides/getting-started-guides/wiki/Configure-a-Travis-CI-job]]
+
+
+
+
